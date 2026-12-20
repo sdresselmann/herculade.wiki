@@ -1,0 +1,3 @@
+- [Old repo analysis](Old-repo-analysis): state of the old repository, as of 2026-11-30                                                                                                                
+- [Ticket triage](Ticket-triage): what became of each old issue, as of 2026-12-10                                                                                                                      
+- [2026-12 refinement issue 2](2026-12-refinement-issue-2): process log of the first refinement
